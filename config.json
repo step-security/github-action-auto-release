@@ -1,0 +1,12 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "reimplemented",
+  "action_type": "composite",
+  "upstream": {
+    "repository": "cloudposse/github-action-auto-release",
+    "synced_tag": "v4.0.1",
+    "synced_commit": "8f9b7192d095af697c5900235e4aecf930663f28",
+    "archived": false
+  }
+}
